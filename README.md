@@ -19,7 +19,7 @@ Stack Docker Compose pronta para produção no Brasil (São Paulo IX.br ~6,6 ms)
 ## Subida rápida (3 minutos)
 
 ```bash
-git clone https://github.com/SEU_USUARIO/yousecure-stack-brasil.git
+git clone https://github.com/gabrielkemmer/yousecure-stack-brasil.git
 cd yousecure-stack-brasil
 cp .env.example .env
 # Edite suas senhas e domínio no .env
